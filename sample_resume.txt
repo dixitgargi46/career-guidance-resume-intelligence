@@ -1,0 +1,16 @@
+SAMPLE RESUME
+
+Name: Alex Student
+Education: Bachelor-level Computer Applications student
+
+Skills:
+Python, C++, SQL, Excel, HTML, CSS, JavaScript, Git,
+data analysis, communication, problem solving, teamwork,
+NumPy, pandas, machine learning, scikit-learn.
+
+Projects:
+1. Student Performance Analysis using Python and pandas.
+2. Basic website using HTML, CSS and JavaScript.
+
+Career interests:
+Data Analyst, Python Developer and Machine Learning Intern.
