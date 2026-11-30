@@ -1,7 +1,5 @@
-
 {
   "project": "Career Guidance and Resume Intelligence",
-  "test_resume": "sample_resume.txt",
   "resume_analysis": {
     "status": "successful",
     "detected_skills": [
@@ -23,49 +21,33 @@
       "teamwork"
     ]
   },
-  "career_recommendations": [
-    {
-      "career": "Web Developer",
-      "skill_coverage": "100%"
-    },
-    {
-      "career": "Machine Learning Intern",
-      "skill_coverage": "83.3%"
-    },
-    {
-      "career": "Python Developer",
-      "skill_coverage": "80%"
+  "career_recommendations": {
+    "status": "successful",
+    "results": {
+      "Web Developer": "100%",
+      "Machine Learning Intern": "83.3%",
+      "Python Developer": "80%"
     }
-  ],
-  "job_matching": [
-    {
-      "job": "Machine Learning Intern",
-      "similarity": "38.1%"
-    },
-    {
-      "job": "Web Developer",
-      "similarity": "27.75%"
-    },
-    {
-      "job": "Python Developer",
-      "similarity": "21.69%"
-    },
-    {
-      "job": "Data Analyst",
-      "similarity": "13.22%"
-    },
-    {
-      "job": "Database Assistant",
-      "similarity": "13.21%"
+  },
+  "job_matching": {
+    "status": "successful",
+    "results": {
+      "ML Intern": "38.1%",
+      "Web Developer": "27.75%",
+      "Python Developer": "21.69%",
+      "Data Analyst": "13.22%",
+      "Database Assistant": "13.21%"
     }
-  ],
+  },
   "skill_gap_analysis": {
+    "status": "successful",
     "career": "Web Developer",
     "skill_coverage": "100%",
     "missing_skills": []
   },
   "chatbot": {
-    "status": "local demo chatbot working",
-    "external_ai_api": "not integrated yet"
+    "status": "successful",
+    "external_ai_api": "Google Gemini API successfully tested",
+    "fallback": "Local fallback available"
   }
 }
